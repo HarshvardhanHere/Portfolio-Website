@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <meta name="description" content="Product management projects and case studies by Harsh G.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="profile-name">Harshvardhan Gaikwad</div>
+        <div class="hamburger" onclick="toggleSidebar()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div class="app-layout">
+        <!-- SIDEBAR (FIXED) -->
+        <aside class="sidebar">
+            <div>
+                <!-- Profile -->
+                <div class="profile-header">
+                    <img src="assets/images/harshvardhan-profile.jpg" alt="Harsh G" class="profile-img">
+                    <h1 class="profile-name">Harshvardhan Gaikwad</h1>
+                    <p class="profile-role">Product Manager</p>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-item">
+                        <span class="nav-icon">🏠</span> Home
+                    </a>
+                    <a href="about.html" class="nav-item">
+                        <span class="nav-icon">👤</span> About
+                    </a>
+                    <a href="projects.html" class="nav-item active">
+                        <span class="nav-icon">🎯</span> Projects
+                    </a>
+                    <a href="research.html" class="nav-item">
+                        <span class="nav-icon">📚</span> Research
+                    </a>
+                    <a href="blog.html" class="nav-item">
+                        <span class="nav-icon">📝</span> The Geopolitics Corner
+                    </a>
+                    <a href="experience.html" class="nav-item">
+                        <span class="nav-icon">💼</span> Experience
+                    </a>
+                    <a href="gallery.html" class="nav-item"><span class="nav-icon">🖼️</span> Gallery</a>
+
+                </nav>
+            </div>
+
+            <!-- Footer / Socials -->
+            <div class="sidebar-footer">
+                <span class="social-label">Socials</span>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/the-geopolitics-corner-b9a448318/" target="_blank" class="social-link"><span class="nav-icon">in</span> LinkedIn</a>
+                    <a href="https://github.com/HarshvardhanHere" target="_blank" class="social-link"><span class="nav-icon">💻</span> GitHub</a>
+                </div>
+                <a href="https://drive.google.com/file/d/170Hf2lJ8TpdGSBcmA2kh7edpikJfUnF3/view?usp=sharing" target="_blank" class="btn-resume">Read Resume →</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <div class="container">
+
+                <h1 class="page-title">Projects</h1>
+
+                <!-- Projects Grid -->
+                <div class="cards-grid">
+
+                    <a href="project-detail.html" class="card">
+                        <h3 class="card-title">SmartFlex Traffic: A deterministic approach to urban decongestion</h3>
+                        <p class="card-description">
+                            A technical product initiative that transforms traffic management from passive monitoring to active coordination. SmartFlex Traffic utilizes a deterministic rule-based architecture to deliver measurable congestion relief, validating the product hypothesis that system-wide optimization yields better outcomes than isolated user routing.
+                        </p>
+                    </a>
+
+                    <a href="project-2-detail.html" class="card">
+                        <h3 class="card-title">Design and development of SMART Bin for high density residential areas</h3>
+                        <p class="card-description">
+                            Intelligent standalone residential compost gas generator that effectively manages household waste and produces biogas. Its novelty lies in the fully automatic, no-touch, no-spillage garbage collection system, integrated with IoT features for real-time monitoring and alerts. This system also reuses wastewater for biogas generation, creating an autonomous and eco-friendly solution for urban waste management.
+
+
+                        </p>
+                    </a>
+
+                    <a href="project-3-detail.html" class="card">
+                        <h3 class="card-title">Fintech Onboarding & Growth Strategy</h3>
+                        <p class="card-description">
+                            Redesigned user onboarding for a neo-banking app targeting Gen-Z users. Conducted
+                            qualitative user research, defined success metrics (D1/D7 retention), and shipped iterative
+                            improvements. Achieved 35% increase in activation rate and reduced drop-off by half.
+                        </p>
+                    </a>
+
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
+

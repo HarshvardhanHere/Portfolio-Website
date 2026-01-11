@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Traffic Analytics Platform - Harshvardhan</title>
+    <meta name="description"
+        content="Next-generation traffic management solution leveraging IoT sensors and machine learning algorithms for real-time optimization.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <style>
+        .product-hero {
+            background: linear-gradient(to bottom, rgba(255, 152, 0, 0.05), rgba(255, 255, 255, 0));
+            padding: 120px 0 80px;
+        }
+
+        .breadcrumb {
+            font-size: 14px;
+            color: var(--color-text-light);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .breadcrumb a {
+            color: var(--color-accent-primary);
+        }
+
+        .product-hero-title {
+            font-size: clamp(36px, 6vw, 56px);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .product-hero-subtitle {
+            font-size: var(--font-size-h5);
+            color: var(--color-text-medium);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .product-hero-image {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-2xl);
+        }
+
+        .feature-card {
+            padding: var(--spacing-lg);
+            background: var(--color-background-secondary);
+            border-radius: var(--radius-md);
+            border-left: 4px solid #FF9800;
+        }
+
+        .feature-icon {
+            font-size: 36px;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .feature-name {
+            font-size: var(--font-size-h5);
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-xl);
+            margin: var(--spacing-2xl) 0;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: clamp(36px, 5vw, 56px);
+            font-weight: 700;
+            color: #FF9800;
+            line-height: 1;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .stat-label {
+            font-size: var(--font-size-body);
+            color: var(--color-text-medium);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .screenshots-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-2xl);
+        }
+
+        .screenshot {
+            width: 100%;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            transition: transform var(--transition-normal);
+        }
+
+        .screenshot:hover {
+            transform: scale(1.03);
+        }
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-lg);
+        }
+
+        .tech-tag {
+            padding: 8px 20px;
+            border-radius: var(--radius-full);
+            background-color: var(--color-background-secondary);
+            color: var(--color-text-dark);
+            font-weight: var(--font-weight-medium);
+            font-size: var(--font-size-base);
+            border: 2px solid var(--color-border);
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #F57C00, #FF9800);
+            color: white;
+            padding: var(--spacing-3xl);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            margin-top: var(--spacing-4xl);
+        }
+
+        .cta-section h3 {
+            color: white;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .cta-section p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .inline-image {
+            max-width: 600px;
+            margin: var(--spacing-2xl) auto;
+            display: block;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html#home" class="nav-logo">
+                <span class="logo-text">Harshvardhan</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#products" class="nav-link">Products</a></li>
+                <li><a href="../index.html#research" class="nav-link">Research</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <section class="product-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> &gt;
+                <a href="../index.html#products">Products</a> &gt;
+                <span>Smart Traffic Analytics Platform</span>
+            </div>
+
+            <h1 class="product-hero-title">Smart Traffic Analytics Platform</h1>
+            <p class="product-hero-subtitle">Real-time traffic management powered by IoT and machine learning</p>
+
+            <div class="product-hero-image">
+                <img src="https://via.placeholder.com/1400x600/FFF3E0/FF9800?text=Traffic+Analytics+Dashboard"
+                    alt="Smart Traffic Analytics Platform Dashboard" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container container-narrow">
+            <h2>Product Overview</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.
+                The Smart Traffic Analytics Platform represents the future of urban traffic management, combining
+                cutting-edge IoT sensor technology
+                with advanced machine learning algorithms to deliver real-time traffic optimization at city scale.
+            </p>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. This comprehensive platform collects data from
+                thousands of distributed
+                sensors across the urban network, including traffic cameras, loop detectors, GPS devices, and connected
+                vehicles. The system
+                processes millions of data points per hour to generate actionable insights for traffic management
+                authorities.
+            </p>
+
+            <img src="https://via.placeholder.com/600x400/FFF3E0/FF9800?text=Real-Time+Sensor+Network"
+                alt="IoT Sensor Network Visualization" class="inline-image">
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.
+                Currently in active development with pilot deployments planned for Q3 2025, the platform features
+                predictive congestion analysis,
+                adaptive signal control,and automated incident detection. The machine learning models continuously learn
+                from historical patterns
+                and real-time conditions to optimize traffic flow across the entire network.
+            </p>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Built on a scalable microservices architecture,
+                the platform can handle
+                cities of any size, from small municipalities to major metropolitan areas. The responsive web dashboard
+                provides traffic managers
+                with intuitive controls and comprehensive analytics, while the mobile app keeps field personnel
+                connected and informed.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--color-background-primary);">
+        <div class="container">
+            <h2 class="text-center">Key Features & Capabilities</h2>
+
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🚥</div>
+                    <h4 class="feature-name">Adaptive Signal Control</h4>
+                    <p>
+                        AI-powered traffic signal optimization that dynamically adjusts timing based on real-time
+                        traffic conditions, reducing wait
+                        times and improving flow efficiency.
+                    </p>
+                </div>
+
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📡</div>
+                    <h4 class="feature-name">IoT Sensor Integration</h4>
+                    <p>
+                        Seamlessly integrates with diverse sensor types including cameras, loop detectors, radar, and
+                        connected vehicle data for
+                        comprehensive traffic monitoring.
+                    </p>
+                </div>
+
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📊</div>
+                    <h4 class="feature-name">Predictive Analytics</h4>
+                    <p>
+                        Machine learning models forecast congestion patterns up to 60 minutes in advance, enabling
+                        proactive traffic management
+                        and incident response.
+                    </p>
+                </div>
+
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🚨</div>
+                    <h4 class="feature-name">Incident Detection</h4>
+                    <p>
+                        Automated detection of accidents, breakdowns, and unusual traffic patterns with instant alerts
+                        to traffic management
+                        centers and emergency services.
+                    </p>
+                </div>
+
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🖥️</div>
+                    <h4 class="feature-name">Advanced Dashboards</h4>
+                    <p>
+                        Real-time visualization of traffic conditions across the entire network with drill-down
+                        capabilities, historical
+                        comparisons, and customizable KPI tracking.
+                    </p>
+                </div>
+
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🔗</div>
+                    <h4 class="feature-name">Public API</h4>
+                    <p>
+                        RESTful API allowing third-party developers to integrate traffic data into navigation apps,
+                        smart city platforms,
+                        and mobility services.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container container-narrow">
+            <h2>Technical Implementation</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. The platform architecture follows a modern
+                event-driven design,
+                utilizing Apache Kafka for real-time data streaming and processing. Sensor data flows through a
+                multi-stage pipeline that
+                includes data validation, enrichment, aggregation, and machine learning inference.
+            </p>
+
+            <img src="https://via.placeholder.com/600x400/FFF3E0/FF9800?text=System+Architecture"
+                alt="Platform Architecture Diagram" class="inline-image">
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.
+                The ML pipeline leverages TensorFlow for deep learning models and Spark MLlib for large-scale data
+                processing. Models are
+                trained on historical data and continuously updated with online learning techniques to adapt to changing
+                traffic patterns.
+            </p>
+
+            <p>
+                Lorem ipsum dolor sit amet. The frontend is built with React and uses WebSockets for real-time updates,
+                ensuring traffic
+                managers see the latest conditions without page refreshes. The mapping interface integrates with Mapbox
+                GL JS for smooth,
+                interactive visualizations of traffic flow, incidents, and sensor locations.
+            </p>
+
+            <h3>Technologies & Tools</h3>
+            <div class="tech-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">TensorFlow</span>
+                <span class="tech-tag">Apache Kafka</span>
+                <span class="tech-tag">Apache Spark</span>
+                <span class="tech-tag">TimescaleDB</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">Kubernetes</span>
+                <span class="tech-tag">AWS</span>
+                <span class="tech-tag">Mapbox GL JS</span>
+                <span class="tech-tag">WebSockets</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--color-background-primary);">
+        <div class="container">
+            <h2 class="text-center">Expected Impact & Projections</h2>
+            <p class="text-center section-subtitle">
+                Anticipated improvements based on pilot testing and simulations
+            </p>
+
+            <div class="stats-grid">
+                <div class="fade-in">
+                    <div class="stat-number">35%</div>
+                    <div class="stat-label">Congestion Reduction</div>
+                </div>
+
+                <div class="fade-in">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Sensors Managed</div>
+                </div>
+
+                <div class="fade-in">
+                    <div class="stat-number">90%</div>
+                    <div class="stat-label">Incident Detection Accuracy</div>
+                </div>
+
+                <div class="fade-in">
+                    <div class="stat-number">60min</div>
+                    <div class="stat-label">Prediction Window</div>
+                </div>
+            </div>
+
+            <div class="container-narrow mt-xl">
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Simulation testing with real historical
+                    data from multiple cities
+                    shows promising results, with average travel time reductions of 20-25% during peak hours and
+                    significant improvements in
+                    overall network efficiency. The platform's ability to predict and prevent congestion before it
+                    occurs represents a paradigm
+                    shift from reactive to proactive traffic management.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center">Platform Screenshots</h2>
+            <p class="text-center section-subtitle">
+                Visual preview of key interfaces and features
+            </p>
+
+            <div class="screenshots-grid">
+                <img src="https://via.placeholder.com/600x400/FFF3E0/FF9800?text=Live+Traffic+Map"
+                    alt="Real-time Traffic Map" class="screenshot fade-in">
+                <img src="https://via.placeholder.com/600x400/FFF3E0/FF9800?text=Predictive+Analytics"
+                    alt="Congestion Prediction Dashboard" class="screenshot fade-in">
+                <img src="https://via.placeholder.com/600x400/FFF3E0/FF9800?text=Incident+Management"
+                    alt="Incident Detection Interface" class="screenshot fade-in">
+                <img src="https://via.placeholder.com/600x400/FFF3E0/FF9800?text=Signal+Control"
+                    alt="Adaptive Signal Control Panel" class="screenshot fade-in">
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container container-narrow">
+            <div class="cta-section">
+                <h3>Interested in This Project?</h3>
+                <p>
+                    I'd be happy to discuss the technical architecture, share insights from the development process,
+                    or explore potential collaboration opportunities.
+                </p>
+                <a href="../index.html#contact" class="btn btn-primary" style="background: white; color: #FF9800;">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="footer-title">Harshvardhan</h3>
+                    <p class="footer-description">
+                        Product Manager specializing in traffic management and smart infrastructure solutions
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#home">Home</a></li>
+                        <li><a href="../index.html#products">Products</a></li>
+                        <li><a href="../index.html#research">Research</a></li>
+                        <li><a href="../index.html#about">About</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Connect</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/the-geopolitics-corner-b9a448318/" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+                            <span class="social-icon">in</span>
+                        </a>
+                        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <span class="social-icon">💻</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Harshvardhan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <span class="scroll-icon">↑</span>
+    </button>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

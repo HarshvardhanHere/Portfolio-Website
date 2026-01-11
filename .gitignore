@@ -1,0 +1,14 @@
+.DS_Store
+.vscode/
+.idea/
+*.log
+node_modules/
+.env
+*.swp
+*.swo
+*~
+.cache/
+dist/
+.tmp/
+Thumbs.db
+desktop.ini

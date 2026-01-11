@@ -1,0 +1,36 @@
+# Portfolio Website Requirements
+
+## Overview
+[Describe your portfolio website vision here]
+
+## Design Preferences
+- Color scheme:
+- Style (modern, minimalist, creative, etc.):
+- Typography preferences:
+
+## Sections to Include
+- [ ] Hero/Landing section
+- [ ] About Me
+- [ ] Skills
+- [ ] Projects/Work
+- [ ] Contact
+- [ ] Other sections:
+
+## Features
+- Navigation style:
+- Animations/Effects:
+- Responsive design requirements:
+- Any special functionality:
+
+## Content
+- Personal information to include:
+- Projects to showcase:
+- Skills to highlight:
+
+## Technical Requirements
+- Any specific frameworks or libraries:
+- SEO considerations:
+- Performance requirements:
+
+## Additional Notes
+[Any other requirements, preferences, or inspiration sources]

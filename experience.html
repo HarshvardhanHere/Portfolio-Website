@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | Harsh G</title>
+    <meta name="description" content="Professional experience and academic involvement.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Experience page specific styles */
+        .experience-tabs { display: flex; justify-content: center; gap: var(--space-md); margin-bottom: var(--space-xl); }
+        .experience-tab { padding: 12px 28px; cursor: pointer; font-weight: 500; color: var(--text-secondary); background: rgba(255,255,255,0.05); border: 1px solid var(--border-color); border-radius: 100px; transition: all 0.3s ease; font-size: 1rem; }
+        .experience-tab[aria-selected="true"] { color:#fff; background: var(--accent-primary); border-color: var(--accent-primary); font-weight:600; box-shadow:0 4px 12px rgba(59,130,246,0.4); }
+        .experience-tab:hover:not([aria-selected="true"]) { background: rgba(255,255,255,0.1); }
+        .experience-content { position: relative; padding-left: 30px; }
+        .timeline { position:absolute; left:10px; width:3px; background:var(--accent-primary); }
+        .dot { position:absolute; width:16px; height:16px; background:#fff; border:3px solid var(--accent-primary); border-radius:50%; }
+    </style>
+</head>
+<body>
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="profile-name">Harshvardhan Gaikwad</div>
+        <div class="hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></div>
+    </header>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div>
+                <div class="profile-header">
+                    <img src="assets/images/harshvardhan-profile.jpg" alt="Harsh G" class="profile-img">
+                    <h1 class="profile-name">Harshvardhan Gaikwad</h1>
+                    <p class="profile-role">Product Manager</p>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-item"><span class="nav-icon">🏠</span> Home</a>
+                    <a href="about.html" class="nav-item"><span class="nav-icon">👤</span> About</a>
+                    <a href="projects.html" class="nav-item"><span class="nav-icon">🎯</span> Projects</a>
+                    <a href="research.html" class="nav-item"><span class="nav-icon">📚</span> Research</a>
+                    <a href="blog.html" class="nav-item"><span class="nav-icon">📝</span> The Geopolitics Corner</a>
+                    <a href="experience.html" class="nav-item active"><span class="nav-icon">💼</span> Experience</a>
+                    <a href="gallery.html" class="nav-item"><span class="nav-icon">🖼️</span> Gallery</a>
+                </nav>
+            </div>
+            <div class="sidebar-footer">
+                <span class="social-label">Socials</span>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/the-geopolitics-corner-b9a448318/" target="_blank" class="social-link"><span class="nav-icon">in</span> LinkedIn</a>
+                    <a href="https://github.com/HarshvardhanHere" target="_blank" class="social-link"><span class="nav-icon">💻</span> GitHub</a>
+                </div>
+                <a href="https://drive.google.com/file/d/170Hf2lJ8TpdGSBcmA2kh7edpikJfUnF3/view?usp=sharing" target="blank" class="btn-resume">Read Resume →</a>
+            </div>
+        </aside>
+        <main class="main-content">
+            <div class="container">
+                <h1 class="page-title">Experience</h1>
+                <div class="experience-tabs" role="tablist">
+                    <button class="experience-tab" id="work-tab" role="tab" aria-selected="true" aria-controls="work-panel">Work Experience</button>
+                    <button class="experience-tab" id="college-tab" role="tab" aria-selected="false" aria-controls="college-panel">College Experience</button>
+                </div>
+                <!-- Work Panel -->
+                <div class="experience-cards" id="work-panel" role="tabpanel" aria-labelledby="work-tab">
+                    <div class="experience-content">
+                        <div class="timeline"></div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Manager</h3>
+                            <p class="card-org">Reliance Industries  Navi Mumbai, Maharashtra</p>
+                            <p class="card-duration">Aug 2025 - Present</p>
+                            <p class="card-description">Coordinating the development of two critical, ₹3,000+ crore transmission projects in Kutch spanning 330 km across five EPC packages and challenging terrains including creeks and salt pans. I managed over 40 internal and external stakeholders and multiple functional teams. My oversight ensured the timely execution of 500+ engineering deliverables per line, daily mobilization tracking, and structural testing aligned with the 15-month L2 schedule. Crucially, I leveraged the digital RoW system I previously developed to streamline project execution, successfully reducing coordination bottlenecks from days to minutes and significantly improving on-ground efficiency.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Graduate Engineering Trainee (Product Manager - Transmission)</h3>
+                            <p class="card-org">Reliance Industries  Navi Mumbai, Maharashtra</p>
+                            <p class="card-duration">Aug 2024 to Aug 2025 (1 yr 1 mo)</p>
+                            <p class="card-description">Spearheaded the development of Reliance's first digital RoW product, replacing corruption-prone paper workflows and managing 100Cr+ in reimbursements. Reduced reimbursement processing time from days to minutes through complete digitization, overseeing requirement gathering (BRD/FSD), user flow design, and UAT. Scaled adoption to 100+ initial users with a robust architecture designed to support 30x growth as new transmission projects go live.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Data Science and R&D Intern</h3>
+                            <p class="card-org">Matel Motion  Pune, Maharashtra</p>
+                            <p class="card-duration">Jun 2023 to Jul 2023 (2 months)</p>
+                            <p class="card-description">At Matel Motion, a supplier for OEMs like Ola and BGauss, I utilized Python to visualize and analyze extensive CAN bus data for EV powertrains. I gained direct exposure to the end-to-end lifecycle of PMSM motors, spanning manufacturing, testing, and assembly processes.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Winter Intern</h3>
+                            <p class="card-org">ONGC (Oil and Natural Gas Corporation)  Mehsana, Gujarat</p>
+                            <p class="card-duration">Jun 2022 to Jun 2022 (1 month)</p>
+                            <p class="card-description">As an intern, I studied well logging, a process that records the physical properties of rocks and fluids in a well-bore. My responsibilities included cleaning, performing basic data analysis on the well log data, and generating reports for the ground team's further processing.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- College Panel -->
+                <div class="experience-cards" id="college-panel" role="tabpanel" aria-labelledby="college-tab" hidden>
+                    <div class="experience-content">
+                        <div class="timeline"></div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Advisor</h3>
+                            <p class="card-org">Anirveda - The Techno-Economics Club of PDEU  Gandhinagar, Gujarat</p>
+                            <p class="card-duration">Jun 2023 to May 2024 (1 yr)</p>
+                            <p class="card-description">As the club advisor, my primary role was crisis intervention and guiding the current executive committee (President, VP, Treasurer) with their doubts and problems. My main responsibility was providing valuable experience and mentorship without directly interfering in the committee's operational matters, ensuring a successful leadership transition.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">President</h3>
+                            <p class="card-org">Anirveda - The Techno-Economics Club of PDEU  Gandhinagar, Gujarat</p>
+                            <p class="card-duration">May 2022 to Jun 2023 (1 yr 2 mo)</p>
+                            <p class="card-description">As the President of the club, I managed and guided a team of over 100 members by establishing structured committees and defining clear responsibilities, ensuring alignment with the club's strategic goals. I successfully expanded the organization, making Anirveda the largest student club on campus through effective outreach and enhanced operational efficiency. Crucially, I secured sponsorships exceeding ₹1,00,000 and oversaw the successful planning and execution of four major college events, each attracting a footfall of 120+ attendees. Throughout my tenure, I actively fostered a collaborative and growth-oriented environment, guiding junior members and promoting accountable leadership practices across the committee.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Social Media and Publicity Head</h3>
+                            <p class="card-org">Anirveda - The Techno-Economics Club of PDEU  Gandhinagar, Gujarat</p>
+                            <p class="card-duration">Jun 2021 to Jun 2022 (1 yr 1 mo)</p>
+                            <p class="card-description">As the Social Media Head, I successfully doubled the engagement and following of the Instagram page, overseeing numerous high-visibility club events. I spearheaded the creation of diverse and creative social media posts, including grid posts, to significantly boost our online presence. Crucially, I was responsible for coordinating the club's largest event, collaborating across teams to ensure effective publicity, maximized attendance, and overall successful execution.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Subcommittee member of the documentation department</h3>
+                            <p class="card-org">Anirveda - The Techno-Economics Club of PDEU  Gandhinagar, Gujarat</p>
+                            <p class="card-duration">December 2020 to Jun 2021 (7 mo)</p>
+                            <p class="card-description">As a member of the content and documentation team, I focused on creating engaging and informative posts for the Anirveda's social media. My primary responsibility was to develop and deliver content that educated and connected with our audience.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Summer School</h3>
+                            <p class="card-org">Indian Institute of Science (IISc)  Bengaluru, Karnataka</p>
+                            <p class="card-duration">Jul 2023 to Jul 2023 (1 mo)</p>
+                            <p class="card-description">Selected as one of 169 participants from across India, including IITs and NITs, for IISc Bangalore's Electrical Engineering Summer School. Received classroom as well has hands on lab experience on current trends in power systems, power electronics, high voltage engineering, computer vision, generative neural networks, and deep learning.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Head of Publications Department</h3>
+                            <p class="card-org">IEEE PDEU Student Chapter  Gandhinagar, Gujarat</p>
+                            <p class="card-duration">Jul 2021 to Aug 2022 (1 yr 2 mo)</p>
+                            <p class="card-description">I was a part of the student chapter of IEEE at my college. I had the responsibility of managing the monthly technical magazine 'Kaleidoscope'. Researching and writing for the magazine was also done by me. I started as the member in the publications department but then was promoted to the position of the head.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Intern - Electrical and DAQ Member</h3>
+                            <p class="card-org">BAJA SAE India Dubai, United Arab Emirates</p>
+                            <p class="card-duration">May 2021 to Aug 2022 (1 yr 4 mo)</p>
+                            <p class="card-description">As a core member of Team eBAJA at PDEU, I led the end-to-end design and manufacturing of an electric All-Terrain Vehicle (ATV) for the SAEINDIA 2022 competition. My technical focus involved optimizing the EV powertrain, including BLDC motor selection, 48V/110Ah Li-ion battery integration, and performance analysis.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Intern - International Exposure Program</h3>
+                            <p class="card-org">Curtin University (Dubai Campus)  Dubai, United Arab Emirates</p>
+                            <p class="card-duration">Jul 2022 to Aug 2022 (1 month)</p>
+                            <p class="card-description">I participated in a program at Curtin University, gaining comprehensive insights into cutting-edge technologies like Plug-in Electric Vehicles, Smart Grids, and advanced battery solutions from over 20 industry experts. I developed key leadership, project management, and design thinking skills via dedicated training and activities. The program included site visits to major innovation hubs such as MBZ Solar, Siemens, and Schneider Electric and an Apple Workshop. This experience enhanced my cross-cultural communication and professional networking abilities, culminating in a detailed final report summarizing all key learnings.</p>
+                        </div>
+                        <div class="experience-card">
+                            <h3 class="card-title">Member</h3>
+                            <p class="card-org">AIESEC  Ahmedabad, Gujarat</p>
+                            <p class="card-duration">Aug 2021 to Feb 2022 (7 months)</p>
+                            <p class="card-description">AIESEC is an international youth-run, non-governmental and not-for-profit organization that provides young people with leadership development, cross-cultural internships, and global volunteer exchange experiences. I have been assigned roles in the Business Development departement of the organization. My responsibility is to search and collaborate with businesses that could fund AIESEC and its activites.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        // Tab switching logic
+        const workTab = document.getElementById('work-tab');
+        const collegeTab = document.getElementById('college-tab');
+        const workPanel = document.getElementById('work-panel');
+        const collegePanel = document.getElementById('college-panel');
+        function activateTab(selectedTab, selectedPanel, otherTab, otherPanel) {
+            selectedTab.setAttribute('aria-selected', 'true');
+            selectedPanel.hidden = false;
+            otherTab.setAttribute('aria-selected', 'false');
+            otherPanel.hidden = true;
+            setTimeout(() => positionDots(selectedPanel), 50);
+        }
+        workTab.addEventListener('click', () => activateTab(workTab, workPanel, collegeTab, collegePanel));
+        collegeTab.addEventListener('click', () => activateTab(collegeTab, collegePanel, workTab, workPanel));
+        function positionDots(panel) {
+            const container = panel.querySelector('.experience-content');
+            const timeline = panel.querySelector('.timeline');
+            const cards = panel.querySelectorAll('.experience-card');
+            if (!container || !timeline || cards.length === 0) return;
+            container.querySelectorAll('.dot').forEach(d => d.remove());
+            let firstTop = 0, lastTop = 0;
+            cards.forEach((card, i) => {
+                const dot = document.createElement('div');
+                dot.className = 'dot';
+                const title = card.querySelector('.card-title');
+                const top = card.offsetTop + (title ? title.offsetTop + title.offsetHeight / 2 : 32);
+                if (i === 0) firstTop = top;
+                if (i === cards.length - 1) lastTop = top;
+                dot.style.left = '3.5px';
+                dot.style.top = (top - 8) + 'px';
+                container.appendChild(dot);
+            });
+            const minHeight = 20;
+            const height = Math.max(lastTop - firstTop, minHeight);
+            timeline.style.top = firstTop + 'px';
+            timeline.style.height = height + 'px';
+            timeline.style.bottom = 'auto';
+        }
+        function initDots() {
+            positionDots(workPanel);
+            positionDots(collegePanel);
+        }
+        document.addEventListener('DOMContentLoaded', initDots);
+        window.addEventListener('resize', initDots);
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
