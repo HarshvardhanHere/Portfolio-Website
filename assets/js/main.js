@@ -49,7 +49,7 @@ function initActiveLinkHighlight() {
 }
 
 /**
- * Initializes the collapsible sliding sidebar and top-left toggle button.
+ * Initializes the collapsible sliding sidebar (open by default on desktop, 68px mini-rail when collapsed).
  */
 function initSidebarToggle() {
     const sidebar = document.querySelector('.sidebar');
@@ -64,22 +64,39 @@ function initSidebarToggle() {
         document.body.appendChild(toggleBtn);
     }
 
+    // Add helpful tooltips to icon links so the collapsed mini-rail stays discoverable
+    sidebar.querySelectorAll('.nav-item, .social-link').forEach(link => {
+        if (!link.title) {
+            const labelParts = [];
+            link.childNodes.forEach(node => {
+                if (node.nodeType === Node.TEXT_NODE) {
+                    const txt = node.textContent.trim();
+                    if (txt) labelParts.push(txt);
+                }
+            });
+            const label = labelParts.join(' ').trim() || link.textContent.trim();
+            if (label) link.title = label;
+        }
+    });
+
     const syncState = (isOpen, persist = true) => {
         document.body.classList.toggle('sidebar-open', isOpen);
         sidebar.classList.toggle('active', isOpen);
         toggleBtn.textContent = isOpen ? '✕' : '☰';
         toggleBtn.setAttribute('aria-expanded', String(isOpen));
-        toggleBtn.setAttribute('aria-label', isOpen ? 'Close sidebar' : 'Open sidebar');
-        toggleBtn.title = isOpen ? 'Close sidebar' : 'Open sidebar';
-        if (persist) {
+        toggleBtn.setAttribute('aria-label', isOpen ? 'Collapse sidebar' : 'Expand sidebar');
+        toggleBtn.title = isOpen ? 'Collapse sidebar' : 'Expand sidebar';
+        if (persist && window.innerWidth > 768) {
             localStorage.setItem('sidebarOpen', String(isOpen));
         }
     };
 
-    // Restore persisted state without slide-in flash on page load
-    const savedOpen = localStorage.getItem('sidebarOpen') === 'true';
+    const isMobile = window.innerWidth <= 768;
+    const saved = localStorage.getItem('sidebarOpen');
+    const initialOpen = isMobile ? false : (saved !== null ? saved === 'true' : true);
+
     document.body.classList.add('sidebar-no-transition');
-    syncState(savedOpen, false);
+    syncState(initialOpen, false);
     requestAnimationFrame(() => {
         requestAnimationFrame(() => {
             document.body.classList.remove('sidebar-no-transition');
