@@ -49,7 +49,7 @@ function initActiveLinkHighlight() {
 }
 
 /**
- * Initializes the collapsible sliding sidebar (open by default on desktop, 68px mini-rail when collapsed).
+ * Initializes the collapsible sliding sidebar (68px icon mini-rail by default on desktop).
  */
 function initSidebarToggle() {
     const sidebar = document.querySelector('.sidebar');
@@ -93,7 +93,7 @@ function initSidebarToggle() {
 
     const isMobile = window.innerWidth <= 768;
     const saved = localStorage.getItem('sidebarOpen');
-    const initialOpen = isMobile ? false : (saved !== null ? saved === 'true' : true);
+    const initialOpen = isMobile ? false : saved === 'true';
 
     document.body.classList.add('sidebar-no-transition');
     syncState(initialOpen, false);
