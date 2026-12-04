@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research</title>
-    <meta name="description" content="Research papers and academic work by Harsh G.">
+    <title>Published Research</title>
+    <meta name="description" content="Peer-reviewed AI and Machine Learning research papers by Harshvardhan Gaikwad.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,9 +14,11 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 
-<body>
+<body class="research-page">
 
     <!-- Mobile Header -->
     <header class="mobile-header">
@@ -29,7 +31,7 @@
     </header>
 
     <div class="app-layout">
-        <!-- SIDEBAR (FIXED) -->
+        <!-- SIDEBAR -->
         <aside class="sidebar">
             <div>
                 <!-- Profile -->
@@ -51,7 +53,7 @@
                         <span class="nav-icon">🎯</span> Projects
                     </a>
                     <a href="research.html" class="nav-item active">
-                        <span class="nav-icon">📚</span> Research
+                        <span class="nav-icon">📚</span> Published Research
                     </a>
                     <a href="blog.html" class="nav-item">
                         <span class="nav-icon">📝</span> The Geopolitics Corner
@@ -60,14 +62,13 @@
                         <span class="nav-icon">💼</span> Experience
                     </a>
                     <a href="gallery.html" class="nav-item"><span class="nav-icon">🖼️</span> Gallery</a>
-
                 </nav>
             </div>
 
             <div class="sidebar-footer">
                 <span class="social-label">Socials</span>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/the-geopolitics-corner-b9a448318/" target="_blank" class="social-link">
+                    <a href="https://www.linkedin.com/in/harshvardhan-gaikwad-8471971bb/" target="_blank" class="social-link">
                         <span class="nav-icon">in</span> LinkedIn
                     </a>
                     <a href="https://github.com/HarshvardhanHere" target="_blank" class="social-link">
@@ -80,47 +81,122 @@
 
         <!-- MAIN CONTENT -->
         <main class="main-content">
-            <div class="container">
+            <div class="container container--wide">
 
-                <h1 class="page-title">Research</h1>
+                <div class="research-header">
+                    <h1 class="page-title">Published Research</h1>
+                    <p class="about-subtitle">5 peer-reviewed Springer and IEEE publications in AI, Machine Learning, and Electric Vehicle battery systems (2,000+ readers).</p>
+                </div>
 
-                <!-- Research Grid -->
-                <div class="cards-grid">
+                <!-- 3x2 Research Bento Grid (Paper 1 tall left + Papers 2-5 on right) -->
+                <div class="research-grid">
 
-                    <a href="research-detail.html" class="card">
-                        <h3 class="card-title">Optimizing State of Charge Estimation in Lithium-Ion Batteries: A Comparative Study of Traditional and Advanced Machine Learning Methods</h3>
-                        <p class="card-description">
-                            Scopus Indexed (Q4): Fifth Congress on Intelligent Systems (Springer LNNS)
+                    <a href="research-detail.html" class="research-card research-card--featured">
+                        <div class="research-card-header">
+                            <div class="research-card-left">
+                                <div class="project-icon-box">
+                                    <i class="fas fa-microchip"></i>
+                                </div>
+                                <span class="paper-number-tag">Paper 1</span>
+                            </div>
+                            <span class="project-badge">Scopus Indexed (Q4) · Springer LNNS</span>
+                        </div>
+                        <h3 class="research-card-title">Optimizing State of Charge Estimation in Lithium-Ion Batteries: A Comparative Study of Traditional and Advanced Machine Learning Methods</h3>
+                        <p class="research-card-description">
+                            Fifth Congress on Intelligent Systems (Springer LNNS)
                         </p>
+                        <p class="research-card-summary">
+                            Benchmarked traditional physical models (Coulomb counting and open-circuit voltage) against Random Forest, SVM, KNN, and Linear Regression using real BMW i3 testing data and MATLAB Simulink simulations, achieving minimal MAE and near-perfect Pearson correlation across nonlinear battery dynamics.
+                        </p>
+                        <div class="research-featured-highlights">
+                            <span class="metric-pill">BMW i3 Test Data</span>
+                            <span class="metric-pill">MATLAB Simulink</span>
+                            <span class="metric-pill">99%+ Accuracy</span>
+                        </div>
+                        <div class="research-card-footer">
+                            <span class="tech">AI / Machine Learning</span>
+                            <span class="research-card-link">Read Summary →</span>
+                        </div>
                     </a>
 
-                    <a href="research-3-detail.html" class="card">
-                        <h3 class="card-title">Predictive Modeling of Li-Ion Battery State of Charge in Electric Vehicles: Study of Modern Machine Learning Regressors</h3>
-                        <p class="card-description">
-                            Scopus Indexed (Q4): Intelligent Systems and Sustainable Computing (Springer SIST)
+                    <a href="research-3-detail.html" class="research-card">
+                        <div class="research-card-header">
+                            <div class="research-card-left">
+                                <div class="project-icon-box">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <span class="paper-number-tag">Paper 2</span>
+                            </div>
+                            <span class="project-badge">Scopus Indexed (Q4) · Springer SIST</span>
+                        </div>
+                        <h3 class="research-card-title">Predictive Modeling of Li-Ion Battery State of Charge in Electric Vehicles: Study of Modern Machine Learning Regressors</h3>
+                        <p class="research-card-description">
+                            Intelligent Systems and Sustainable Computing (Springer SIST)
                         </p>
+                        <div class="research-card-footer">
+                            <span class="tech">ML Regressors</span>
+                            <span class="research-card-link">Read Summary →</span>
+                        </div>
                     </a>
 
-                    <a href="research-2-detail.html" class="card">
-                        <h3 class="card-title">Data-Driven SoC Forecasting in Electric Vehicles: A Federated Learning Perspective</h3>
-                        <p class="card-description">
-                            Springer (New Series): Computational Modeling and Sustainable Energy (Proceedings of ICCMSE 2023)
+                    <a href="research-2-detail.html" class="research-card">
+                        <div class="research-card-header">
+                            <div class="research-card-left">
+                                <div class="project-icon-box">
+                                    <i class="fas fa-network-wired"></i>
+                                </div>
+                                <span class="paper-number-tag">Paper 3</span>
+                            </div>
+                            <span class="project-badge">Springer New Series · ICCMSE 2023</span>
+                        </div>
+                        <h3 class="research-card-title">Data-Driven SoC Forecasting in Electric Vehicles: A Federated Learning Perspective</h3>
+                        <p class="research-card-description">
+                            Computational Modeling and Sustainable Energy (Proceedings of ICCMSE 2023)
                         </p>
+                        <div class="research-card-footer">
+                            <span class="tech">Federated Learning</span>
+                            <span class="research-card-link">Read Summary →</span>
+                        </div>
                     </a>
 
-
-                    <a href="research-4-detail.html" class="card">
-                        <h3 class="card-title">Open Research Issues of Battery Usage for Electric Vehicles</h3>
-                        <p class="card-description">
-                            Scopus Indexed (Q4): Proceedings of Third International Conference on Computing, Communications, and Cyber-Security (Springer LNNS)
+                    <a href="research-4-detail.html" class="research-card">
+                        <div class="research-card-header">
+                            <div class="research-card-left">
+                                <div class="project-icon-box">
+                                    <i class="fas fa-battery-three-quarters"></i>
+                                </div>
+                                <span class="paper-number-tag">Paper 4</span>
+                            </div>
+                            <span class="project-badge">Scopus Indexed (Q4) · Springer LNNS</span>
+                        </div>
+                        <h3 class="research-card-title">Open Research Issues of Battery Usage for Electric Vehicles</h3>
+                        <p class="research-card-description">
+                            Third International Conference on Computing, Communications, and Cyber-Security (Springer LNNS)
                         </p>
+                        <div class="research-card-footer">
+                            <span class="tech">EV Battery Systems</span>
+                            <span class="research-card-link">Read Summary →</span>
+                        </div>
                     </a>
 
-                    <a href="research-5-detail.html" class="card">
-                        <h3 class="card-title">Application of an Expert System for Reverse Parking Sensor in an Electrical Vehicle</h3>
-                        <p class="card-description">
-                            Scopus Indexed: 2021 IEEE International Conference on Intelligent Systems, Smart and Green Technologies (ICISSGT)
+                    <a href="research-5-detail.html" class="research-card">
+                        <div class="research-card-header">
+                            <div class="research-card-left">
+                                <div class="project-icon-box">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <span class="paper-number-tag">Paper 5</span>
+                            </div>
+                            <span class="project-badge">Scopus Indexed · IEEE ICISSGT</span>
+                        </div>
+                        <h3 class="research-card-title">Application of an Expert System for Reverse Parking Sensor in an Electrical Vehicle</h3>
+                        <p class="research-card-description">
+                            2021 IEEE International Conference on Intelligent Systems, Smart and Green Technologies (ICISSGT)
                         </p>
+                        <div class="research-card-footer">
+                            <span class="tech">Expert Systems</span>
+                            <span class="research-card-link">Read Summary →</span>
+                        </div>
                     </a>
 
                 </div>
@@ -134,4 +210,3 @@
 </body>
 
 </html>
-

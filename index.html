@@ -7,16 +7,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Harshvardhan Gaikwad</title>
     <meta name="description"
-        content="Product Manager specializing in strategy, user research, and scalable digital solutions.">
+        content="Harshvardhan Gaikwad: Product Manager, BITSoM MBA Candidate, AI & ML Researcher. Ask my AI assistant about my work, projects, and background.">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <!-- Styles -->
     <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 
-<body>
+<body class="home-page">
     <!-- Mobile Header -->
     <header class="mobile-header">
         <div class="profile-name">Harshvardhan Gaikwad</div>
@@ -24,8 +26,9 @@
             <span></span><span></span><span></span>
         </div>
     </header>
+
     <div class="app-layout">
-        <!-- SIDEBAR (FIXED) -->
+        <!-- SIDEBAR -->
         <aside class="sidebar">
             <div>
                 <!-- Profile -->
@@ -39,7 +42,7 @@
                     <a href="index.html" class="nav-item active"><span class="nav-icon">🏠</span> Home</a>
                     <a href="about.html" class="nav-item"><span class="nav-icon">👤</span> About</a>
                     <a href="projects.html" class="nav-item"><span class="nav-icon">🎯</span> Projects</a>
-                    <a href="research.html" class="nav-item"><span class="nav-icon">📚</span> Research</a>
+                    <a href="research.html" class="nav-item"><span class="nav-icon">📚</span> Published Research</a>
                     <a href="blog.html" class="nav-item"><span class="nav-icon">📝</span> The Geopolitics Corner</a>
                     <a href="experience.html" class="nav-item"><span class="nav-icon">💼</span> Experience</a>
                     <a href="gallery.html" class="nav-item"><span class="nav-icon">🖼️</span> Gallery</a>
@@ -49,7 +52,7 @@
             <div class="sidebar-footer">
                 <span class="social-label">Socials</span>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/the-geopolitics-corner-b9a448318/" target="_blank" class="social-link"><span
+                    <a href="https://www.linkedin.com/in/harshvardhan-gaikwad-8471971bb/" target="_blank" class="social-link"><span
                             class="nav-icon">in</span> LinkedIn</a>
                     <a href="https://github.com/HarshvardhanHere" target="_blank" class="social-link"><span class="nav-icon">💻</span>
                         GitHub</a>
@@ -58,76 +61,102 @@
             </div>
         </aside>
 
-        <!-- MAIN CONTENT -->
+        <!-- MAIN CONTENT (Single-Screen 2-Column Workspace) -->
         <main class="main-content">
-            <div class="container">
-                <!-- HERO SECTION -->
-                <section class="hero-section">
-                    <p class="hero-greeting">Hello there! I'm Harshvardhan</p>
-                    <h1 class="hero-title">I'm a Product Manager passionate about building impactful solutions for users
-                        and
-                        businesses.</h1>
-                    <p class="hero-description" style="margin-bottom: 20px; text-align: justify;" >
+            <div class="container container--wide home-workspace">
 
-                        A builder and curious mind fascinated by systems and their impact 
-                        on society. During the day, I architect digital solutions for complex infrastructure challenges, from streamlining
-                         multi-crore transmission projects to designing intelligent urban systems. By the night, I explore the intersection
-                          of technology, geopolitics, and societal transformation through my personal endeavor The Geopolitics Corner.
-                    </p>
+                <!-- LEFT: CHATGPT / GEMINI STYLE PORTFOLIO AI -->
+                <section class="home-chat-panel" aria-label="Ask Harshvardhan's AI Assistant">
+                    <header class="chat-panel-header">
+                        <div class="chat-identity">
+                            <div class="avatar-gradient avatar-gradient--sm"></div>
+                            <div>
+                                <div class="chat-heading-row">
+                                    <h1 class="chat-title">Harshvardhan Gaikwad</h1>
+                                    <span class="chat-rag-badge">RAG AI</span>
+                                </div>
+                                <p class="chat-role-line">Product Manager · BITSoM MBA '28</p>
+                            </div>
+                        </div>
+                        <span id="availability-pill" class="availability-pill"></span>
+                    </header>
 
-                    <p>
+                    <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
 
-                    <p class="hero-description" style="text-align: justify;">My journey spans building scalable products at the intersection of tech and infrastructure, leading teams as a campus leader, and contributing to research on machine learning and predictive systems. I'm equally comfortable diving into traffic optimization algorithms, discussing global supply chains, or designing IoT-enabled waste management systems for dense urban areas. I thrive in these complex environments where data meets the physical world, constantly seeking patterns that lead to smarter, more efficient decision-making. What drives me is understanding why problems exist, how technology can solve them, and what impact that creates for users, businesses, and society. Welcome to my corner of the web. Explore my projects, research, experiences, and perspectives.
-                    </p>
-                </section>
+                    <div class="chat-bottom">
+                        <div class="chat-chips" aria-label="Suggested questions">
+                            <button type="button" class="chat-chip" data-prompt="Why did Harshvardhan decide to pursue an MBA at BITSoM?">Why MBA?</button>
+                            <button type="button" class="chat-chip" data-prompt="Tell me about Harshvardhan's work experience at Reliance.">Work Experience</button>
+                            <button type="button" class="chat-chip" data-prompt="Tell me about Harshvardhan's AI, ML research papers and Design Patent.">AI/ML Research &amp; Patent</button>
+                            <button type="button" class="chat-chip" data-prompt="What roles and internships is Harshvardhan looking for?">Target Roles</button>
+                            <button type="button" class="chat-chip" data-prompt="What are Harshvardhan's skills, hometown, and hobbies outside work?">Skills &amp; Hobbies</button>
+                        </div>
 
-                <!-- FEATURED PROJECTS -->
-                <section class="mt-lg">
-                    <div
-                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-md);">
-                        <h2 style="font-size: 1.5rem; margin: 0;">Projects</h2>
-                        <a href="projects.html"
-                            style="color: var(--accent-primary); font-weight: 500; font-size: 0.9rem;">View All →</a>
-                    </div>
-                    <div class="cards-grid">
-                        <a href="project-detail.html" class="card">
-                            <h3 class="card-title">SmartFlex Traffic</h3>
-                            <p class="card-description">
-                                A technical product initiative that transforms traffic management from passive monitoring to active coordination. It utilizes a deterministic rule-based architecture to deliver measurable congestion relief, validating the product hypothesis that system-wide optimization yields better outcomes than isolated user routing.
-                            </p>
-                        </a>
-                        <a href="project-2-detail.html" class="card">
-                            <h3 class="card-title">Design and development of SMART Bin for high density residential areas</h3>
-                            <p class="card-description">
-                                Intelligent standalone residential compost gas generator that effectively manages household waste and produces biogas. Its novelty lies in the fully automatic, no-touch, no-spillage garbage collection system, integrated with IoT features for real-time monitoring and alerts. This system also reuses wastewater for biogas generation, creating an autonomous and eco-friendly solution for urban waste management.
-
-                            </p>
-                        </a>
-                    </div>
-                </section>
-
-                <!-- LATEST RESEARCH -->
-                <section class="mt-lg" style="margin-bottom: var(--space-xl);">
-                    <div
-                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-md);">
-                        <h2 style="font-size: 1.5rem; margin: 0;">Latest Research</h2>
-                        <a href="research.html"
-                            style="color: var(--accent-primary); font-weight: 500; font-size: 0.9rem;">View All →</a>
-                    </div>
-                    <div class="cards-grid">
-                        <a href="research-detail.html" class="card">
-                            <h3 class="card-title">Optimizing State of Charge Estimation in Lithium-Ion Batteries: A Comparative Study of Traditional and Advanced Machine Learning Methods</h3>
-                            <p class="card-description">
-                                Comparative study of traditional vs. machine learning methods for SoC estimation in EV lithium-ion batteries using BMW i3 testing data and MATLAB simulations.
-                            </p>
-                        </a>
+                        <form id="chat-form" class="chat-input-bar">
+                            <input
+                                id="chat-input"
+                                type="text"
+                                class="chat-input"
+                                placeholder="Ask anything about my work, MBA, projects, research, or hobbies..."
+                                autocomplete="off"
+                                maxlength="300"
+                            >
+                            <button type="submit" class="chat-send-btn" aria-label="Send message" title="Send">
+                                <i class="fas fa-arrow-up"></i>
+                            </button>
+                        </form>
                     </div>
                 </section>
+
+                <!-- RIGHT: COMPACT TIMELINE PANEL -->
+                <aside class="home-timeline-panel" aria-label="Career and Education Timeline">
+                    <div class="home-timeline-header">
+                        <h2 class="home-timeline-title">Timeline</h2>
+                        <a href="experience.html" class="home-timeline-more">Full Details →</a>
+                    </div>
+
+                    <div class="mini-timeline">
+                        <div class="mini-timeline-item">
+                            <span class="mini-timeline-dot"></span>
+                            <div class="mini-timeline-period">2026 - Present</div>
+                            <h3 class="mini-timeline-role">MBA in General Management</h3>
+                            <p class="mini-timeline-meta">BITS Pilani School of Management (BITSoM)</p>
+                            <p class="mini-timeline-detail">Part of Consulting Club; top 0.5% national case comp.</p>
+                        </div>
+
+                        <div class="mini-timeline-item">
+                            <span class="mini-timeline-dot"></span>
+                            <div class="mini-timeline-period">2024 - 2026</div>
+                            <h3 class="mini-timeline-role">Product Manager</h3>
+                            <p class="mini-timeline-meta">Reliance Industries</p>
+                            <p class="mini-timeline-detail">Led 0-to-1 software build and production rollout.</p>
+                        </div>
+
+                        <div class="mini-timeline-item">
+                            <span class="mini-timeline-dot"></span>
+                            <div class="mini-timeline-period">2020 - 2024</div>
+                            <h3 class="mini-timeline-role">BTech Electrical Engineering</h3>
+                            <p class="mini-timeline-meta">Pandit Deendayal Energy University (PDEU)</p>
+                            <p class="mini-timeline-detail">Published 5 AI papers and earned a Design Patent.</p>
+                        </div>
+                    </div>
+
+                    <div class="home-quick-links">
+                        <a href="about.html" class="home-quick-link">👤 About Me</a>
+                        <a href="projects.html" class="home-quick-link">🎯 Projects</a>
+                        <a href="research.html" class="home-quick-link">📚 Research</a>
+                        <a href="blog.html" class="home-quick-link">📝 Geopolitics</a>
+                    </div>
+                </aside>
+
             </div>
         </main>
     </div>
+
     <!-- Scripts -->
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/data.js?v=2"></script>
+    <script src="assets/js/rag.js?v=2"></script>
+    <script src="assets/js/main.js?v=2"></script>
 </body>
 
 </html>

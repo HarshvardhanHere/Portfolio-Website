@@ -1,6 +1,0 @@
-﻿C:\Users\Admin\.gemini\antigravity\scratch\portfolio-website\about.html: 2
-C:\Users\Admin\.gemini\antigravity\scratch\portfolio-website\gallery.html: 1
-C:\Users\Admin\.gemini\antigravity\scratch\portfolio-website\project-2-detail.html: 3
-C:\Users\Admin\.gemini\antigravity\scratch\portfolio-website\project-3-detail.html: 2
-
-Total '' found: 8

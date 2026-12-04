@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GovTech Workflow Automation MVP</title>
+    <meta name="description" content="Resilient government portal workflow automation using Temporal for state persistence and n8n for reusable approvals.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="mobile-header">
+        <div class="profile-name">Harshvardhan Gaikwad</div>
+        <div class="hamburger" onclick="toggleSidebar()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div>
+                <div class="profile-header">
+                    <img src="assets/images/harshvardhan-profile.jpg" alt="Harsh G" class="profile-img">
+                    <h1 class="profile-name">Harshvardhan Gaikwad</h1>
+                    <p class="profile-role">Product Manager</p>
+                </div>
+
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-item"><span class="nav-icon">🏠</span> Home</a>
+                    <a href="about.html" class="nav-item"><span class="nav-icon">👤</span> About</a>
+                    <a href="projects.html" class="nav-item active"><span class="nav-icon">🎯</span> Projects</a>
+                    <a href="research.html" class="nav-item"><span class="nav-icon">📚</span> Published Research</a>
+                    <a href="blog.html" class="nav-item"><span class="nav-icon">📝</span> The Geopolitics Corner</a>
+                    <a href="experience.html" class="nav-item"><span class="nav-icon">💼</span> Experience</a>
+                    <a href="gallery.html" class="nav-item"><span class="nav-icon">🖼️</span> Gallery</a>
+                </nav>
+            </div>
+
+            <div class="sidebar-footer">
+                <span class="social-label">Socials</span>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/harshvardhan-gaikwad-8471971bb/" target="_blank" class="social-link">
+                        <span class="nav-icon">in</span> LinkedIn
+                    </a>
+                    <a href="https://github.com/HarshvardhanHere" target="_blank" class="social-link">
+                        <span class="nav-icon">💻</span> GitHub
+                    </a>
+                </div>
+                <a href="https://drive.google.com/file/d/170Hf2lJ8TpdGSBcmA2kh7edpikJfUnF3/view?usp=sharing" target="_blank" class="btn-resume">Read Resume →</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="container">
+
+                <a href="projects.html" class="back-link">← Back to Projects</a>
+
+                <div class="detail-header">
+                    <h1 class="detail-title">GovTech Workflow Automation MVP</h1>
+                    <p class="detail-subtitle">Eliminating outage data loss and repetitive portal engineering with Temporal durable execution and n8n orchestration.</p>
+                </div>
+
+                <div class="detail-content">
+                    <h2>Overview</h2>
+                    <p>
+                        Government and public-sector portals frequently suffer from two operational bottlenecks: fragile multi-step forms that lose applicant state during server or network outages, and bespoke, single-use engineering builds for every new approval process. This MVP demonstrates a resilient, modular workflow architecture tailored for high-reliability GovTech applications.
+                    </p>
+
+                    <h2>Architecture &amp; Core Capabilities</h2>
+                    <p>
+                        <strong>Durable State Persistence with Temporal:</strong> Integrated Temporal workflows to preserve exact execution state across long-running, multi-actor government processes. Even if a service crashes or experiences downtime mid-submission, workflows resume cleanly from their last checkpoint without losing user data or requiring duplicate submissions.
+                    </p>
+                    <p>
+                        <strong>Design-Once-Reuse-Always Pipelines with n8n:</strong> Automated standard government approval flows (such as employee transfers and loan approvals) into configurable, reusable n8n workflow templates so teams can compose new approval chains without rebuilding boilerplate integration logic.
+                    </p>
+
+                    <h2>Key Outcomes</h2>
+                    <p>
+                        Eliminated workflow data loss during infrastructure outages, standardized multi-step approval routing across recurring public-sector use cases, and established a reusable blueprint for rapidly launching new citizen and administrative services.
+                    </p>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
+

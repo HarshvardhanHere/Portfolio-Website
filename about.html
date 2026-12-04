@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
     <meta name="description"
-        content="Learn more about Harsh G, a Product Manager passionate about building impactful solutions.">
+        content="Learn more about Harshvardhan Gaikwad: engineering, MBA at BITSoM, product leadership, patents, research, and geopolitics.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,9 +15,11 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 
-<body>
+<body class="about-page">
 
     <!-- Mobile Header -->
     <header class="mobile-header">
@@ -30,7 +32,7 @@
     </header>
 
     <div class="app-layout">
-        <!-- SIDEBAR (FIXED) -->
+        <!-- SIDEBAR -->
         <aside class="sidebar">
             <div>
                 <!-- Profile -->
@@ -52,7 +54,7 @@
                         <span class="nav-icon">🎯</span> Projects
                     </a>
                     <a href="research.html" class="nav-item">
-                        <span class="nav-icon">📚</span> Research
+                        <span class="nav-icon">📚</span> Published Research
                     </a>
                     <a href="blog.html" class="nav-item">
                         <span class="nav-icon">📝</span> The Geopolitics Corner
@@ -70,7 +72,7 @@
             <div class="sidebar-footer">
                 <span class="social-label">Socials</span>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/the-geopolitics-corner-b9a448318/" target="_blank" class="social-link"><span
+                    <a href="https://www.linkedin.com/in/harshvardhan-gaikwad-8471971bb/" target="_blank" class="social-link"><span
                             class="nav-icon">in</span> LinkedIn</a>
                     <a href="https://github.com/HarshvardhanHere" target="_blank" class="social-link"><span class="nav-icon">💻</span>
                         GitHub</a>
@@ -81,53 +83,44 @@
 
         <!-- MAIN CONTENT -->
         <main class="main-content">
-            <div class="container">
+            <div class="container container--wide">
 
-                <!-- PAGE HEADER -->
-                <h1 class="page-title">About Me</h1>
-
-                <!-- CONTENT -->
-                <div class="detail-content" style="text-align: justify;">
-                    <p>
-                        I'm a Product Manager with experience building digital products that solve real user problems.
-                        My journey started in engineering, where I developed a passion for understanding how systems
-                        work, but I quickly realized that building the <em>right</em> thing is just as important as
-                        building it right.
-                    </p>
-
-                    <p>
-                        Throughout my career, I've had the opportunity to work on impactful projects from streamlining
-                        urban infrastructure planning to building IoT-enabled smart city solutions. I thrive in
-                        identifying user pain points, defining product strategy, and collaborating with cross-functional
-                        teams to deliver scalable solutions.
-                    </p>
-
-                    <p>
-                        My approach centers on deep user empathy, data-driven prioritization, and cross-functional
-                        collaboration. I believe in building products that not only meet business goals but also create
-                        meaningful value for users. Whether it's conducting user research, defining roadmaps, or working
-                        closely with engineering and design teams, I focus on impact.
-                    </p>
-
-                    <p>
-                        Beyond work, I'm passionate about geopolitics, strategy, and understanding how global power
-                        dynamics shape technology and markets. I write about these topics to explore the intersection of
-                        product thinking and strategic foresight.
-                    </p>
-
-                    <p>
-                        Welcome to my portfolio a showcase of my work, research, and perspectives on building impactful
-                        digital products. Feel free to explore my projects, research papers, and The Geopolitics Corner.
+                <div class="about-header">
+                    <h1 class="page-title">About Me</h1>
+                    <p class="about-subtitle">
+                        Electrical engineer turned 0-to-1 product builder, currently pursuing my MBA in General Management at BITS Pilani School of Management. Click any card to explore.
                     </p>
                 </div>
+
+                <section id="about-grid" class="about-grid about-grid--compact" aria-label="Aspects of my background">
+                </section>
 
             </div>
         </main>
     </div>
 
+    <!-- Detail Modal -->
+    <div id="about-modal" class="about-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" aria-hidden="true">
+        <div class="about-modal-card">
+            <button type="button" class="about-modal-close" aria-label="Close details">&times;</button>
+            <div class="about-modal-header">
+                <div class="project-icon-box">
+                    <i id="about-modal-icon" class="fas fa-star"></i>
+                </div>
+                <span id="about-modal-badge" class="project-badge"></span>
+            </div>
+            <h2 id="about-modal-title" class="about-modal-title"></h2>
+            <p id="about-modal-desc" class="about-modal-desc"></p>
+            <ul id="about-modal-list" class="about-modal-list"></ul>
+            <div class="about-modal-footer">
+                <a id="about-modal-action" href="#" class="btn-small">Explore →</a>
+            </div>
+        </div>
+    </div>
+
     <!-- Scripts -->
+    <script src="assets/js/data.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 
 </html>
-

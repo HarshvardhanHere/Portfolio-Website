@@ -12,3 +12,5 @@ dist/
 .tmp/
 Thumbs.db
 desktop.ini
+__pycache__/
+*.pyc

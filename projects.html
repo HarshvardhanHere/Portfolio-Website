@@ -14,9 +14,11 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 
-<body>
+<body class="projects-page">
 
     <!-- Mobile Header -->
     <header class="mobile-header">
@@ -51,7 +53,7 @@
                         <span class="nav-icon">🎯</span> Projects
                     </a>
                     <a href="research.html" class="nav-item">
-                        <span class="nav-icon">📚</span> Research
+                        <span class="nav-icon">📚</span> Published Research
                     </a>
                     <a href="blog.html" class="nav-item">
                         <span class="nav-icon">📝</span> The Geopolitics Corner
@@ -68,7 +70,7 @@
             <div class="sidebar-footer">
                 <span class="social-label">Socials</span>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/the-geopolitics-corner-b9a448318/" target="_blank" class="social-link"><span class="nav-icon">in</span> LinkedIn</a>
+                    <a href="https://www.linkedin.com/in/harshvardhan-gaikwad-8471971bb/" target="_blank" class="social-link"><span class="nav-icon">in</span> LinkedIn</a>
                     <a href="https://github.com/HarshvardhanHere" target="_blank" class="social-link"><span class="nav-icon">💻</span> GitHub</a>
                 </div>
                 <a href="https://drive.google.com/file/d/170Hf2lJ8TpdGSBcmA2kh7edpikJfUnF3/view?usp=sharing" target="_blank" class="btn-resume">Read Resume →</a>
@@ -77,38 +79,15 @@
 
         <!-- MAIN CONTENT -->
         <main class="main-content">
-            <div class="container">
+            <div class="container container--wide">
 
-                <h1 class="page-title">Projects</h1>
+                <div class="projects-header">
+                    <h1 class="page-title">Projects</h1>
+                    <p class="about-subtitle">Selected builds across patented IoT hardware, urban mobility systems, and fault-tolerant workflow automation.</p>
+                </div>
 
-                <!-- Projects Grid -->
-                <div class="cards-grid">
-
-                    <a href="project-detail.html" class="card">
-                        <h3 class="card-title">SmartFlex Traffic: A deterministic approach to urban decongestion</h3>
-                        <p class="card-description">
-                            A technical product initiative that transforms traffic management from passive monitoring to active coordination. SmartFlex Traffic utilizes a deterministic rule-based architecture to deliver measurable congestion relief, validating the product hypothesis that system-wide optimization yields better outcomes than isolated user routing.
-                        </p>
-                    </a>
-
-                    <a href="project-2-detail.html" class="card">
-                        <h3 class="card-title">Design and development of SMART Bin for high density residential areas</h3>
-                        <p class="card-description">
-                            Intelligent standalone residential compost gas generator that effectively manages household waste and produces biogas. Its novelty lies in the fully automatic, no-touch, no-spillage garbage collection system, integrated with IoT features for real-time monitoring and alerts. This system also reuses wastewater for biogas generation, creating an autonomous and eco-friendly solution for urban waste management.
-
-
-                        </p>
-                    </a>
-
-                    <a href="project-3-detail.html" class="card">
-                        <h3 class="card-title">Fintech Onboarding & Growth Strategy</h3>
-                        <p class="card-description">
-                            Redesigned user onboarding for a neo-banking app targeting Gen-Z users. Conducted
-                            qualitative user research, defined success metrics (D1/D7 retention), and shipped iterative
-                            improvements. Achieved 35% increase in activation rate and reduced drop-off by half.
-                        </p>
-                    </a>
-
+                <!-- 3-Column Symmetric Projects Grid -->
+                <div class="projects-grid">
                 </div>
 
             </div>
@@ -116,6 +95,7 @@
     </div>
 
     <!-- Scripts -->
+    <script src="assets/js/data.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 
